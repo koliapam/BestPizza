@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Контакти Best Pizza, графік роботи, карта розташування та зони доставки.">
+  <title>Контакти та доставка | Best Pizza</title>
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container-fluid shell header-inner">
+      <a class="brand" href="index.html">BEST PIZZA<span>ПІЦЕРІЯ В ОДЕСІ</span></a>
+      <nav class="main-nav" aria-label="Головна навігація"><a href="index.html">Головна</a><a href="about.html">Про нас</a><a href="menu.html">Меню</a><a href="contacts.html" aria-current="page">Контакти</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container-fluid shell main-content">
+
+    <h1 class="page-title">Контакти та доставка</h1>
+    <section id="contact-details" class="contact-grid">
+      <div>
+        <h2 class="visually-hidden">Контактна інформація</h2>
+        <dl class="contacts-list">
+          <dt>Назва:</dt><dd>Best Pizza</dd>
+          <dt>Адреса:</dt><dd>м. Одеса, вул. Дерибасівська, 15.</dd>
+          <dt>Телефон:</dt><dd>+380 XX XXX XX XX</dd>
+          <dt>Електронна пошта:</dt><dd id="contact-email">info@bestpizza.com.ua</dd>
+          <dt>Графік роботи:</dt><dd>Щодня з 10:00 до 22:00.</dd>
+        </dl>
+        <button type="button" class="btn pizza-btn" id="contact-toggle" aria-expanded="false" aria-controls="contact-panel">Зв’язатися з нами <span aria-hidden="true">→</span></button>
+        <div class="contact-panel" id="contact-panel" hidden><p>Це навчальний прототип. Контакти демонстраційні.</p><button class="btn filter" id="copy-email" type="button">Копіювати адресу пошти</button><p role="status" id="copy-status"></p></div>
+      </div>
+      <div><img class="img-fluid location-photo" src="images/location.jpg" alt="Ілюстративна карта розташування піцерії в Одесі"></div>
+    </section>
+    <section id="delivery" class="delivery">
+      <h2>Зони доставки</h2>
+      <div class="delivery-grid">
+        <img class="img-fluid delivery-photo" src="images/delivery.jpg" alt="Схематична карта зеленої, жовтої та червоної зон доставки">
+        <div class="feature delivery-details"><h3>Умови доставки</h3><ul class="zone-list"><li><span class="zone green"></span>Безкоштовна доставка від 500 грн</li><li><span class="zone yellow"></span>Доставка — 50 грн</li><li><span class="zone red"></span>Доставка недоступна</li></ul><hr><p><strong>Години доставки:</strong> 10:00–22:00</p><p><strong>Орієнтовний час доставки:</strong> 30–60 хвилин</p><p><strong>Самовивіз із піцерії</strong></p><p class="demo-note">Карта й умови наведені для навчального прототипу.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container-fluid shell">
+      <div class="footer-grid">
+        <a class="brand" href="index.html">BEST PIZZA<span>ПІЦЕРІЯ В ОДЕСІ</span></a>
+        <div><p class="footer-label">НАВІГАЦІЯ</p><nav class="footer-nav" aria-label="Нижня навігація"><a href="index.html">Головна</a><a href="about.html">Про нас</a><a href="menu.html">Меню</a><a href="contacts.html" aria-current="page">Контакти</a></nav></div>
+        <div><p class="footer-label">ЗВ’ЯЗОК</p><a href="contacts.html#contact-details">info@bestpizza.com.ua</a><p>Щодня з 10:00 до 22:00</p></div>
+        <div><p class="footer-label">ДОСТАВКА</p><a href="contacts.html#delivery">Зони доставки</a></div>
+      </div>
+      <div class="copyright">© 2026 Best Pizza. Усі права захищені. Навчальний проєкт.</div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Меню піцерії Best Pizza: шість видів піци, склад, розміри та ціни.">
+  <title>Меню та ціни | Best Pizza</title>
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="site-header">
+    <div class="container-fluid shell header-inner">
+      <a class="brand" href="index.html">BEST PIZZA<span>ПІЦЕРІЯ В ОДЕСІ</span></a>
+      <nav class="main-nav" aria-label="Головна навігація"><a href="index.html">Головна</a><a href="about.html">Про нас</a><a href="menu.html" aria-current="page">Меню</a><a href="contacts.html">Контакти</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container-fluid shell main-content">
+
+    <h1 class="page-title menu-title">Наше меню</h1>
+    <div class="filters" role="group" aria-label="Категорії піци">
+      <button type="button" class="btn filter active" data-filter="all" aria-pressed="true">Усі піци</button>
+      <button type="button" class="btn filter" data-filter="classic" aria-pressed="false">Класичні</button>
+      <button type="button" class="btn filter" data-filter="meat" aria-pressed="false">М’ясні</button>
+      <button type="button" class="btn filter" data-filter="cheese" aria-pressed="false">Сирні</button>
+    </div>
+    <p id="filter-status" class="visually-hidden" role="status">Показано 6 позицій</p>
+    <div class="pizza-grid"><article class="pizza-card" data-category="classic meat">
+        <img class="img-fluid pizza-photo" src="images/pepperoni.jpg" alt="Пепероні">
+        <div class="pizza-details"><h2>Пепероні</h2><p>Моцарела, пікантна салямі, томатний соус.</p><div class="price-row"><span>30 см</span><strong>329 грн</strong></div></div>
+      </article>
+<article class="pizza-card" data-category="classic cheese">
+        <img class="img-fluid pizza-photo" src="images/margherita.jpg" alt="Маргарита">
+        <div class="pizza-details"><h2>Маргарита</h2><p>Моцарела, свіжі томати, базилік.</p><div class="price-row"><span>30 см</span><strong>279 грн</strong></div></div>
+      </article>
+<article class="pizza-card" data-category="cheese">
+        <img class="img-fluid pizza-photo" src="images/four-cheese.jpg" alt="Чотири сири">
+        <div class="pizza-details"><h2>Чотири сири</h2><p>Моцарела, пармезан, горгонзола, вершковий сир.</p><div class="price-row"><span>30 см</span><strong>349 грн</strong></div></div>
+      </article>
+<article class="pizza-card" data-category="meat">
+        <img class="img-fluid pizza-photo" src="images/hawaiian.jpg" alt="Гавайська">
+        <div class="pizza-details"><h2>Гавайська</h2><p>Куряче філе, ананаси, моцарела, томатний соус.</p><div class="price-row"><span>30 см</span><strong>319 грн</strong></div></div>
+      </article>
+<article class="pizza-card" data-category="meat">
+        <img class="img-fluid pizza-photo" src="images/meat.jpg" alt="М’ясна">
+        <div class="pizza-details"><h2>М’ясна</h2><p>Шинка, бекон, салямі, моцарела.</p><div class="price-row"><span>30 см</span><strong>389 грн</strong></div></div>
+      </article>
+<article class="pizza-card" data-category="classic">
+        <img class="img-fluid pizza-photo" src="images/mushroom.jpg" alt="Грибна">
+        <div class="pizza-details"><h2>Грибна</h2><p>Печериці, моцарела, вершковий соус.</p><div class="price-row"><span>30 см</span><strong>299 грн</strong></div></div>
+      </article></div>
+  </main>
+  <footer class="site-footer">
+    <div class="container-fluid shell">
+      <div class="footer-grid">
+        <a class="brand" href="index.html">BEST PIZZA<span>ПІЦЕРІЯ В ОДЕСІ</span></a>
+        <div><p class="footer-label">НАВІГАЦІЯ</p><nav class="footer-nav" aria-label="Нижня навігація"><a href="index.html">Головна</a><a href="about.html">Про нас</a><a href="menu.html" aria-current="page">Меню</a><a href="contacts.html">Контакти</a></nav></div>
+        <div><p class="footer-label">ЗВ’ЯЗОК</p><a href="contacts.html#contact-details">info@bestpizza.com.ua</a><p>Щодня з 10:00 до 22:00</p></div>
+        <div><p class="footer-label">ДОСТАВКА</p><a href="contacts.html#delivery">Зони доставки</a></div>
+      </div>
+      <div class="copyright">© 2026 Best Pizza. Усі права захищені. Навчальний проєкт.</div>
+    </div>
+  </footer>
+</body>
+</html>
